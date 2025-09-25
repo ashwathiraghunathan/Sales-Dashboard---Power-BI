@@ -4,6 +4,12 @@ This project is an interactive Power BI dashboard built to analyze restaurant sa
 
 <img width="1303" height="732" alt="image" src="https://github.com/user-attachments/assets/94a026f1-cce4-4937-b025-b46d7902a756" />
 
+<img width="1305" height="730" alt="image" src="https://github.com/user-attachments/assets/4352aef4-b873-491f-bc5c-2207f01db9b7" />
+
+<img width="1301" height="731" alt="image" src="https://github.com/user-attachments/assets/e23c562e-523f-4cc2-acb0-306615814335" />
+
+<img width="1307" height="732" alt="image" src="https://github.com/user-attachments/assets/cc7371cc-d9c4-4cb3-908e-d47ce9943f52" />
+
 
 🔑 Key Highlights
 
