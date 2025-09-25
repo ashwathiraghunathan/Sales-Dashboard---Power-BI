@@ -1,0 +1,57 @@
+Power BI Sales Dashboard
+
+This project is an interactive Power BI dashboard built to analyze restaurant sales across different cities, restaurants, and months. It provides a 360° view of performance through KPIs and visual insights.
+
+🔑 Key Highlights
+
+KPIs: Net Revenue (₹40.52M), Total Orders (86,894), Average Order Value (₹575.69)
+
+Restaurant Analysis:
+
+Barbeque Nation leads in revenue
+
+Domino’s & McDonald’s lead in total orders
+
+Starbucks & Annapoorna are strong mid-tier performers
+
+City Insights:
+
+Delhi has the highest revenue, orders, and customer base
+
+Mumbai shows lowest unique customers but fastest delivery times
+
+Monthly Trends:
+
+Peak sales in August, lowest in June
+
+Discounts highest in May, but didn’t align with peak revenue
+
+Customer & Delivery Metrics:
+
+Distinct customer count highest in Delhi
+
+Average delivery time ~32.8 minutes across cities
+
+📌 Features
+
+Restaurant-wise Revenue vs Orders (bubble chart)
+
+City-wise analysis using maps and combo charts
+
+Month-wise sales trends (revenue, customers, discounts)
+
+Ratings & discount patterns by restaurant
+
+KPIs for quick insights
+
+🎯 Objective
+
+The dashboard helps stakeholders:
+
+Identify top-performing restaurants & cities
+
+Monitor monthly sales fluctuations
+
+Optimize discount strategies
+
+Improve customer experience through delivery and engagement insights
