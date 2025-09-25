@@ -2,6 +2,9 @@ Power BI Sales Dashboard
 
 This project is an interactive Power BI dashboard built to analyze restaurant sales across different cities, restaurants, and months. It provides a 360° view of performance through KPIs and visual insights.
 
+<img width="1303" height="732" alt="image" src="https://github.com/user-attachments/assets/94a026f1-cce4-4937-b025-b46d7902a756" />
+
+
 🔑 Key Highlights
 
 KPIs: Net Revenue (₹40.52M), Total Orders (86,894), Average Order Value (₹575.69)
