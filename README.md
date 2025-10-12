@@ -10,7 +10,9 @@ This project is an interactive Power BI dashboard built to analyze restaurant sa
 
 <img width="1307" height="732" alt="image" src="https://github.com/user-attachments/assets/cc7371cc-d9c4-4cb3-908e-d47ce9943f52" />
 
-https://github.com/ashwathiraghunathan/Sales-Dashboard---Power-BI/blob/main/Sales_dashboard_power%20bi.pbix
+
+Dashboard : https://github.com/ashwathiraghunathan/Sales-Dashboard---Power-BI/blob/main/Sales_dashboard_power%20bi.pbix
+
 
 
 🔑 Key Highlights
